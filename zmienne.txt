@@ -1,3 +1,3 @@
-zmienna A = 5
-zmienna B = 7
-zmienna C = 13
+zmienna A = 50
+zmienna B = 70
+zmienna C = 130
