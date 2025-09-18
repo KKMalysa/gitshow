@@ -1,0 +1,3 @@
+zmienna A = 5
+zmienna B = 7
+zmienna C = 13
