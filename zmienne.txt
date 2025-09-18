@@ -1,3 +1,9 @@
-zmienna A = 50
-zmienna B = 70
-zmienna C = 130
+//<<<<<<< HEAD
+//zmienna A = 50
+//zmienna B = 70
+//zmienna C = 130
+//=======
+zmienna A = 1
+zmienna B = 1
+zmienna C = 1
+//>>>>>>> branch2
